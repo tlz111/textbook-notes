@@ -1,0 +1,46 @@
+{
+  "name": "textbook-notes",
+  "version": "1.1.0",
+  "description": "Read a textbook section PDF, explain derivations with targeted worked examples and figures, and build a Word study-notes document with native equations.",
+  "author": {
+    "name": "tlz111",
+    "url": "https://github.com/tlz111"
+  },
+  "homepage": "https://github.com/tlz111/textbook-notes",
+  "repository": "https://github.com/tlz111/textbook-notes",
+  "keywords": [
+    "textbook",
+    "study-notes",
+    "pdf",
+    "docx",
+    "word",
+    "education",
+    "codex",
+    "dsh",
+    "math",
+    "signals-and-systems"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "教材精讲",
+    "shortDescription": "把教材章节整理成带图、例题和必记公式的 Word 精讲",
+    "longDescription": "读取教材章节或扫描版教材 PDF，开头先说明本节研究什么，把重点公式的每一步推导讲清楚，在真正的难点处配针对性例题并通过例题讲解，在需要处配上带标注的解释图，把必须记住的公式加粗，并生成带 Word 原生公式的精讲文档。",
+    "developerName": "tlz111",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/tlz111/textbook-notes",
+    "supportURL": "https://github.com/tlz111/textbook-notes/issues",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "用教材精讲总结第 4.13 节，并生成 Word 文档",
+      "把这本教材的这一节整理成带图和例题的精讲",
+      "把需要记忆的公式加粗，生成可复习的 Word 笔记"
+    ],
+    "brandColor": "#2F6B9A",
+    "screenshots": []
+  }
+}

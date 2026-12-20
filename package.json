@@ -1,8 +1,8 @@
 {
   "name": "@local/textbook-notes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Read a textbook section, explain every derivation step, and build a Word study-notes document.",
+  "description": "Read a textbook section, explain every derivation step, and build a Word study-notes document. Works as a DeepSeek Harness bundle and an OpenAI Codex plugin.",
   "type": "module",
   "exports": {
     ".": "./index.js",
@@ -14,7 +14,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "skill",
-    "scripts",
+    "codex-plugin",
+    ".agents",
     "README.md",
     "icon.svg"
   ],

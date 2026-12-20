@@ -1,0 +1,7 @@
+interface:
+  display_name: "教材精讲"
+  short_description: "把教材章节整理成带图、例题和必记公式的 Word 精讲"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  brand_color: "#2F6B9A"
+  default_prompt: "用 $textbook-notes 总结这本教材的指定章节，并生成带解释图和必记公式的 Word 文档。"

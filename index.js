@@ -11,10 +11,12 @@ import { basename, dirname, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const PLUGIN_DIR = dirname(fileURLToPath(import.meta.url));
+const CODEX_PLUGIN_DIR = join(PLUGIN_DIR, "codex-plugin");
+const SKILL_DIR = join(CODEX_PLUGIN_DIR, "skills", "textbook-notes");
 const SKILL_TEXT = readFileSync(join(PLUGIN_DIR, "skill", "textbook-notes.md"), "utf8");
-const DOCX_SCRIPT = join(PLUGIN_DIR, "scripts", "textbook_docx.py");
-const PDF_SCRIPT = join(PLUGIN_DIR, "scripts", "textbook_pdf.py");
-const FIGURE_SCRIPT = join(PLUGIN_DIR, "scripts", "textbook_figure.py");
+const DOCX_SCRIPT = join(SKILL_DIR, "scripts", "textbook_docx.py");
+const PDF_SCRIPT = join(SKILL_DIR, "scripts", "textbook_pdf.py");
+const FIGURE_SCRIPT = join(SKILL_DIR, "scripts", "textbook_figure.py");
 
 const MAX_RENDER_PAGES = 8;
 const RENDER_DPI = 144;
