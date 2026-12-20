@@ -22,3 +22,7 @@ codex plugin add textbook-notes@textbook-notes
 ```
 
 From a local checkout, replace the first argument with the repository path.
+
+## License
+
+MIT

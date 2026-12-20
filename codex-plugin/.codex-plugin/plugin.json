@@ -1,6 +1,6 @@
 {
   "name": "textbook-notes",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Read a textbook section PDF, explain derivations with targeted worked examples and figures, and build a Word study-notes document with native equations.",
   "author": {
     "name": "tlz111",
@@ -8,6 +8,7 @@
   },
   "homepage": "https://github.com/tlz111/textbook-notes",
   "repository": "https://github.com/tlz111/textbook-notes",
+  "license": "MIT",
   "keywords": [
     "textbook",
     "study-notes",

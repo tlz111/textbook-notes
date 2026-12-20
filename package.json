@@ -1,8 +1,9 @@
 {
   "name": "@local/textbook-notes",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Read a textbook section, explain every derivation step, and build a Word study-notes document. Works as a DeepSeek Harness bundle and an OpenAI Codex plugin.",
+  "license": "MIT",
   "type": "module",
   "exports": {
     ".": "./index.js",
@@ -16,6 +17,7 @@
     "skill",
     "codex-plugin",
     ".agents",
+    "LICENSE",
     "README.md",
     "icon.svg"
   ],
